@@ -3,7 +3,7 @@
     "id": "979874411702",
     "restype": "watchface",
     "name": "NIXIE TUBE PRO",
-    "description": "## 说明\n\n辉光管数字表盘的方屏版。感觉还要继续调整, 先分享出来, 没有借用原来的描线外壳, 另外当前版本还没有动画\n\n## 支持设备\n\n- 小米手环 9 Pro / 10 Pro\n- REDMI Watch 6 / REDMI Watch 5\n\n手环 10 / 11 请用另一款“辉光管NIXIE TUBE”\n\n更多分享在小红书 @叫我Brin就好",
+    "description": "## 说明\n\n辉光管数字表盘的方屏版。没有借用原来的NIXIE TUBE描线外壳\n\n此版本没有亮屏动画\n\n## 支持设备\n\n- 小米手环 9 Pro / 10 Pro\n- REDMI Watch 6 / REDMI Watch 5\n\n手环 10 / 11 请用另一款“辉光管NIXIE TUBE”\n\n更多分享在小红书 @叫我Brin就好",
     "preview": [
       "media/03-设备.png",
       "media/04-辉光管.png",
