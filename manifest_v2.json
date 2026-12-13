@@ -48,6 +48,12 @@
     }
   },
   "ext": {
+    "i18n": {
+      "en": {
+        "name": "NIXIE TUBE PRO",
+        "description": "## Notes\n\nThe square-screen version of the Nixie tube digit face. It doesn't reuse the original NIXIE TUBE line-drawn casing\n\nThis version has no screen-on animation\n\n## Supported devices\n\n- Xiaomi Smart Band 9 Pro / 10 Pro\n- REDMI Watch 6 / REDMI Watch 5\n\nFor Smart Band 10 / 11, please use the other face, \"NIXIE TUBE\"\n\nMore shared on Xiaohongshu (RedNote) @叫我Brin就好"
+      }
+    },
     "enableAstroBoxCreatorFeatures": true
   }
 }
